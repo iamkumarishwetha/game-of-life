@@ -1,0 +1,48 @@
+# Game of Life
+
+## Overview
+
+This project implements Conway's Game of Life in PHP using an object-oriented approach.
+
+The universe is represented as a 25x25 grid where each cell can be either:
+
+* Alive (1)
+* Dead (0)
+
+A Glider pattern is initialized near the center of the grid and the state of the universe is printed for multiple generations.
+
+## Rules
+
+1. Any live cell with fewer than two live neighbours dies.
+2. Any live cell with two or three live neighbours survives.
+3. Any live cell with more than three live neighbours dies.
+4. Any dead cell with exactly three live neighbours becomes alive.
+
+## Implementation
+
+The solution consists of a `GameOfLife` class responsible for:
+
+* Initializing the universe
+* Creating the Glider pattern
+* Counting live neighbours
+* Computing the next generation
+* Printing the grid state
+
+## How to Run
+Place the project in your XAMPP htdocs directory and open:
+`http://localhost/gameoflife/`
+
+### Command Line
+```bash
+php index.php
+```
+
+## Requirements
+* PHP 8.0 or higher
+
+## Notes
+
+* Grid size: 25 × 25
+* Initial pattern: Glider
+* Language: PHP
+* Approach: Object-Oriented Programming
