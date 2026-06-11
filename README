@@ -29,10 +29,26 @@ The solution consists of a `GameOfLife` class responsible for:
 * Printing the grid state
 
 ## How to Run
-Place the project in your XAMPP htdocs directory and open:
-`http://localhost/gameoflife/`
 
-### Command Line
+### Option 1: XAMPP / localhost
+
+1. Download or clone this repository
+2. If downloaded as ZIP, extract it — the folder will be named `game-of-life-master`
+3. Rename the folder to `gameoflife` (optional, for a cleaner URL)
+4. Place the folder inside your XAMPP `htdocs` directory
+5. Open in browser:
+   - If renamed: `http://localhost/gameoflife/`
+   - If not renamed: `http://localhost/game-of-life-master/`
+
+### Option 2: Clone via Git (recommended)
+
+```bash
+git clone https://github.com/iamkumarishwetha/game-of-life.git gameoflife
+```
+Then place the `gameoflife` folder in `htdocs` and open `http://localhost/gameoflife/`
+
+### Option 3: Command Line (PHP built-in server)
+
 ```bash
 php index.php
 ```
